@@ -1,0 +1,377 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mamata ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#170b2e,#65245e,#d94e91);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.tag {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #ffc4df;
+}
+
+h1 {
+  font-size: clamp(38px,9vw,65px);
+  margin: 20px 0;
+  color: #ffe4f1;
+  text-shadow: 0 0 25px #ff72bd;
+}
+
+.name {
+  font-size: clamp(30px,7vw,48px);
+  color: #ffb8dc;
+  text-shadow: 0 0 20px #ff83c8;
+}
+
+.cake {
+  font-size: 85px;
+  margin: 20px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-13px); }
+}
+
+.intro {
+  max-width: 480px;
+  line-height: 1.9;
+  color: #ffe4f0;
+  font-size: 17px;
+  margin-top: 15px;
+}
+
+button {
+  border: none;
+  border-radius: 40px;
+  padding: 15px 25px;
+  background: linear-gradient(135deg,#ffb5d5,#ffe1ed);
+  color: #72234f;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 12px;
+  box-shadow: 0 0 20px #ff8ac4;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.07);
+}
+
+#letter {
+  display: none;
+  max-width: 490px;
+  width: 100%;
+  padding: 27px 22px;
+  margin-top: 25px;
+  background: #ffffff17;
+  border: 1px solid #ffffff55;
+  border-radius: 22px;
+  backdrop-filter: blur(12px);
+  animation: appear 1s;
+}
+
+#letter h2 {
+  color: #ffc5e0;
+  margin-bottom: 15px;
+}
+
+#letter p {
+  line-height: 2;
+  color: #fff0f7;
+  font-size: 16px;
+}
+
+#musicStatus {
+  color: #ffd7e9;
+  font-size: 13px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  pointer-events: none;
+  z-index: 1;
+  animation: float 7s linear forwards;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 12px;
+  color: #ffc5df;
+  line-height: 2;
+}
+
+.sparkle {
+  color: #ffe5a8;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  to { text-shadow: 0 0 20px white; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="tag">A LITTLE SURPRISE MADE WITH LOVE</div>
+
+  <div class="cake">🎂</div>
+
+  <h1>Happy Birthday</h1>
+
+  <div class="name">Mamata Tamang ❤️</div>
+
+  <p class="intro">
+    Today is your special day.
+    May your smile shine brighter than the stars
+    and may your life be filled with endless happiness. 🦋
+  </p>
+
+  <button onclick="openLetter()">
+    💌 Open Your Special Letter
+  </button>
+
+  <button id="musicBtn" onclick="toggleMusic()">
+    🎵 Play Our Song
+  </button>
+
+  <div id="musicStatus">A little melody just for you ✨</div>
+
+  <div id="letter">
+
+    <h2>Dear Mamata ❤️</h2>
+
+    <p>
+      Happy Birthday, beautiful soul! 🥹💗
+
+      <br><br>
+
+      Sometimes even a short time with someone
+      can create memories that stay for a long time.
+
+      <br><br>
+
+      Hami dherai time sangai ta bhayenau,
+      tara tyo sano samaya pani mero lagi special chha.
+
+      <br><br>
+
+      Aaja hami friends jastai bolchhau,
+      and I'm genuinely happy that we can still talk.
+
+      <br><br>
+
+      I don't know what the future holds,
+      but I still care about you.
+      Timro happiness mero lagi important chha.
+
+      <br><br>
+
+      Distance le hamilai tada rakhe pani,
+      I hope your dreams take you everywhere
+      you wish to go.
+
+      <br><br>
+
+      No expectations, no pressure.
+      Just genuine care and lots of good wishes.
+
+      <br><br>
+
+      Keep smiling, keep shining,
+      and always be happy, Mamata! ❤️
+
+      <br><br>
+
+      <b>Some people remain special, even when things change.</b>
+
+    </p>
+
+    <div style="font-size:38px;margin-top:20px">
+      🌹 🦋 💗
+    </div>
+
+    <h2 style="margin-top:15px">
+      Happy Birthday Once Again! 🎂
+    </h2>
+
+  </div>
+
+  <footer>
+    <span class="sparkle">Made with ❤️</span>
+    <br>
+    A little birthday surprise from your coder.
+    <br>
+    For Mamata Tamang 💗
+  </footer>
+
+</div>
+
+<script>
+
+// LETTER SURPRISE
+function openLetter() {
+  const letter = document.getElementById("letter");
+
+  letter.style.display = "block";
+
+  document.querySelector("button").innerText =
+    "💗 Your Special Letter";
+
+  letter.scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+// FLOATING HEARTS
+function createHeart() {
+  const heart = document.createElement("div");
+
+  heart.className = "heart";
+
+  heart.innerHTML = ["❤️","💕","💗","💖","🌸","🦋"][
+    Math.floor(Math.random() * 6)
+  ];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (18 + Math.random() * 25) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 450);
+
+
+// ORIGINAL SOFT SYNTH MELODY
+// No external music file required.
+
+let audioContext = null;
+let musicTimer = null;
+let noteIndex = 0;
+
+const melody = [
+  523.25, 659.25, 783.99, 659.25,
+  587.33, 659.25, 523.25, 440.00,
+  523.25, 659.25, 698.46, 659.25,
+  587.33, 523.25, 493.88, 523.25
+];
+
+function playNote(freq) {
+  if (!audioContext) return;
+
+  const oscillator = audioContext.createOscillator();
+  const gain = audioContext.createGain();
+
+  oscillator.type = "sine";
+  oscillator.frequency.value = freq;
+
+  gain.gain.setValueAtTime(0.0001, audioContext.currentTime);
+  gain.gain.exponentialRampToValueAtTime(
+    0.11, audioContext.currentTime + 0.04
+  );
+  gain.gain.exponentialRampToValueAtTime(
+    0.0001, audioContext.currentTime + 0.75
+  );
+
+  oscillator.connect(gain);
+  gain.connect(audioContext.destination);
+
+  oscillator.start();
+  oscillator.stop(audioContext.currentTime + 0.8);
+}
+
+async function toggleMusic() {
+  const btn = document.getElementById("musicBtn");
+  const status = document.getElementById("musicStatus");
+
+  if (!audioContext) {
+    const AudioClass =
+      window.AudioContext || window.webkitAudioContext;
+
+    if (!AudioClass) {
+      status.innerText = "Audio not supported in this browser.";
+      return;
+    }
+
+    audioContext = new AudioClass();
+  }
+
+  if (musicTimer) {
+    clearInterval(musicTimer);
+    musicTimer = null;
+
+    await audioContext.suspend();
+
+    btn.innerText = "🎵 Play Our Song";
+    status.innerText = "Music paused 💗";
+
+  } else {
+    await audioContext.resume();
+
+    playNote(melody[noteIndex % melody.length]);
+
+    noteIndex++;
+
+    musicTimer = setInterval(() => {
+      playNote(melody[noteIndex % melody.length]);
+      noteIndex++;
+    }, 650);
+
+    btn.innerText = "⏸ Pause Music";
+    status.innerText = "Playing a little melody for Mamata ❤️";
+  }
+}
+
+</script>
+
+</body>
+</html>
